@@ -1,19 +1,31 @@
 ---
 layout: page
-title: Welcome to Lagrange!
+title: Acerca de
+author: Diego Collado
 permalink: /about
 ---
 
-Lagrange is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused blogging platform for your personal site or blog. Below you can find everything you need to get started.
+## De qué trata este blog
 
-### Getting Started
+Este blog reúne **rutas de senderismo**, consejos de equipo y crónicas de las salidas por Cantabria.
 
-[Getting Started]({{ site.github.url }}{% post_url 2015-10-10-getting-started %}): getting started with installing Lagrange, whether you are completely new to using Jekyll, or simply just migrating to a new Jekyll theme.
+## Quién escribe
 
-### Example Content
+Soy **Diego**, estudiante de informática. Mis aficiones:
 
-[Text and Formatting]({{ site.github.url }}{% post_url 2014-01-01-text-formatting-examples %})
+- *Senderismo* por Cantabria
+- Fotografía de paisaje
+- Admirar el paisaje
 
-### Questions?
+### Mi lema
 
-This theme is completely free and open source software. You may use it however you want, as it is distributed under the [MIT License](http://choosealicense.com/licenses/mit/). If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=My%question%about%Lagrange%is:%&amp;via=paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new).
+> Cada ruta empieza con un primer paso.
+
+| Afición | Frecuencia |
+|---------|------------|
+| Senderismo | Cada fin de semana |
+| Fotografía | En cada salida |
+
+---
+
+Puedes ver mi trabajo en [GitHub](https://github.com/Colladin).

@@ -1,7 +1,16 @@
+cat > menu/contact.md << 'EOF'
 ---
 layout: page
-title: Contact
+title: Contacto
+author: Diego Collado
 permalink: /contact
 ---
 
-If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=%40paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new)
+¿Quieres apuntarte a una salida o tienes alguna duda sobre las rutas?
+
+1. Escríbeme a [diego.collado@educantabria.es](mailto:diego.collado@educantabria.es).
+2. Cuéntame qué ruta te interesa.
+3. Te respondo con el punto de encuentro y la hora de salida.
+
+También puedes abrir una incidencia en [GitHub](https://github.com/Colladin).
+EOF
