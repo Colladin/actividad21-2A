@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://colladin.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://colladin.github.io/actividad21-2A/" rel="alternate" type="text/html" /><updated>2026-12-10T15:09:39+00:00</updated><id>https://colladin.github.io/actividad21-2A/feed.xml</id><title type="html">Senderismo en Cantabria</title><subtitle>Rutas, material y crónicas de montaña en Cantabria</subtitle><author><name>Diego Collado</name></author><entry><title type="html">Ruta del Pas</title><link href="https://colladin.github.io/actividad21-2A/ruta-del-pas" rel="alternate" type="text/html" title="Ruta del Pas" /><published>2026-11-20T00:00:00+00:00</published><updated>2026-11-20T00:00:00+00:00</updated><id>https://colladin.github.io/actividad21-2A/ruta-del-pas</id><content type="html" xml:base="https://colladin.github.io/actividad21-2A/ruta-del-pas"><![CDATA[<p>El pasado sábado hicimos la <strong>Ruta del Pas</strong>, un paseo de <em>dificultad baja</em>.</p>
+
+<p><img src="/actividad21-2A/assets/img/ruta-pas.jpg" alt="Camino junto al río Pas" /></p>
+
+<h2 id="lo-mejor-del-día">Lo mejor del día</h2>
+
+<ul>
+  <li>Bosque de ribera</li>
+  <li>Poca gente</li>
+  <li>Parada para comer junto al río</li>
+</ul>
+
+<blockquote>
+  <p>Una ruta perfecta para empezar.</p>
+</blockquote>]]></content><author><name>Diego Collado</name></author><category term="rutas" /><category term="senderismo" /><category term="rio" /><category term="facil" /><summary type="html"><![CDATA[El pasado sábado hicimos la Ruta del Pas, un paseo de dificultad baja.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://colladin.github.io/actividad21-2A/ruta-pas.jpg" /><media:content medium="image" url="https://colladin.github.io/actividad21-2A/ruta-pas.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Fotografiar el bosque en otoño</title><link href="https://colladin.github.io/actividad21-2A/fotos-de-otono" rel="alternate" type="text/html" title="Fotografiar el bosque en otoño" /><published>2026-11-02T00:00:00+00:00</published><updated>2026-11-02T00:00:00+00:00</updated><id>https://colladin.github.io/actividad21-2A/fotos-de-otono</id><content type="html" xml:base="https://colladin.github.io/actividad21-2A/fotos-de-otono"><![CDATA[<p>Octubre y noviembre son los mejores meses para <strong>fotografiar</strong> el bosque.</p>
+
+<p><img src="/actividad21-2A/assets/img/otono.jpg" alt="Hayedo en otoño" /></p>
+
+<h3 id="consejos-rápidos">Consejos rápidos</h3>
+
+<ol>
+  <li>Sal a primera hora</li>
+  <li>Aprovecha la luz lateral</li>
+  <li>Lleva una <a href="https://es.wikipedia.org/wiki/Bater%C3%ADa_el%C3%A9ctrica">batería extra</a></li>
+</ol>]]></content><author><name>Diego Collado</name></author><category term="fotografia" /><category term="otoño" /><category term="bosque" /><summary type="html"><![CDATA[Octubre y noviembre son los mejores meses para fotografiar el bosque.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://colladin.github.io/actividad21-2A/otono.jpg" /><media:content medium="image" url="https://colladin.github.io/actividad21-2A/otono.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Material básico para empezar</title><link href="https://colladin.github.io/actividad21-2A/material-basico" rel="alternate" type="text/html" title="Material básico para empezar" /><published>2026-10-10T00:00:00+00:00</published><updated>2026-10-10T00:00:00+00:00</updated><id>https://colladin.github.io/actividad21-2A/material-basico</id><content type="html" xml:base="https://colladin.github.io/actividad21-2A/material-basico"><![CDATA[<p>No necesitas mucho para empezar, pero sí lo <strong>esencial</strong>.</p>
+
+<p><img src="/actividad21-2A/assets/img/material.jpg" alt="Mochila y botas de montaña" /></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Elemento</th>
+      <th>Imprescindible</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Botas</td>
+      <td>Sí</td>
+    </tr>
+    <tr>
+      <td>Agua</td>
+      <td>Sí</td>
+    </tr>
+    <tr>
+      <td>Chubasquero</td>
+      <td>Sí</td>
+    </tr>
+    <tr>
+      <td>Bastones</td>
+      <td>Opcional</td>
+    </tr>
+  </tbody>
+</table>
+
+<blockquote>
+  <p>Mejor que sobre que que falte.</p>
+</blockquote>]]></content><author><name>Diego Collado</name></author><category term="equipo" /><category term="material" /><category term="mochila" /><summary type="html"><![CDATA[No necesitas mucho para empezar, pero sí lo esencial.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://colladin.github.io/actividad21-2A/material.jpg" /><media:content medium="image" url="https://colladin.github.io/actividad21-2A/material.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

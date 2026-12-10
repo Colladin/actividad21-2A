@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Senderismo en Cantabria</title>
+		<description>Rutas, material y crónicas de montaña en Cantabria</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Ruta del Pas</title>
+				
+					<dc:creator>Diego Collado</dc:creator>
+				
+				
+					<description>&lt;p&gt;El pasado sábado hicimos la &lt;strong&gt;Ruta del Pas&lt;/strong&gt;, un paseo de &lt;em&gt;dificultad baja&lt;/em&gt;.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+				<link>https://colladin.github.io/ruta-del-pas</link>
+				<guid isPermaLink="true">https://colladin.github.io/ruta-del-pas</guid>
+			</item>
+		
+			<item>
+				<title>Fotografiar el bosque en otoño</title>
+				
+					<dc:creator>Diego Collado</dc:creator>
+				
+				
+					<description>&lt;p&gt;Octubre y noviembre son los mejores meses para &lt;strong&gt;fotografiar&lt;/strong&gt; el bosque.&lt;/p&gt;
+</description>
+				
+				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+				<link>https://colladin.github.io/fotos-de-otono</link>
+				<guid isPermaLink="true">https://colladin.github.io/fotos-de-otono</guid>
+			</item>
+		
+			<item>
+				<title>Material básico para empezar</title>
+				
+					<dc:creator>Diego Collado</dc:creator>
+				
+				
+					<description>&lt;p&gt;No necesitas mucho para empezar, pero sí lo &lt;strong&gt;esencial&lt;/strong&gt;.&lt;/p&gt;
+</description>
+				
+				<pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
+				<link>https://colladin.github.io/material-basico</link>
+				<guid isPermaLink="true">https://colladin.github.io/material-basico</guid>
+			</item>
+		
+	</channel>
+</rss>
