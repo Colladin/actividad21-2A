@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Contacto
@@ -13,4 +12,3 @@ permalink: /contact
 3. Te respondo con el punto de encuentro y la hora de salida.
 
 También puedes abrir una incidencia en [GitHub](https://github.com/Colladin).
-EOF
