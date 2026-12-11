@@ -1,4 +1,3 @@
-cat > menu/rutas.md << 'EOF'
 ---
 layout: page
 title: Catálogo de rutas
@@ -29,4 +28,3 @@ Ruta *exigente* con vistas a toda la cordillera.
 | Pico Tresmares | 14 km | Alta |
 
 > Consulta siempre el parte meteorológico antes de salir.
-EOF

@@ -1,4 +1,4 @@
-cat > menu/contact.md << 'EOF'
+
 ---
 layout: page
 title: Contacto
