@@ -34,7 +34,6 @@ baseurl:            "/actividad21-2A"
 exclude:
   - vendor/
   - docs/
-  - _config.aws.yml
-  - amplify.yml
+  - _config.s3.yml
   - ejercicio2B.md
   - capturas/
